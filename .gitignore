@@ -1,0 +1,39 @@
+﻿# Python environments
+.venv/
+.venv_cloud/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.xml
+*credentials*.json
+*service-account*.json
+*secret*.json
+load_zoho.ps1
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Logs and runtime evidence
+*.log
+*evidence*.json
+*evidence*.txt
+.adk/
+resource_name.txt
+
+# Archives and editor settings
+*.zip
+.vscode/
+.idea/
